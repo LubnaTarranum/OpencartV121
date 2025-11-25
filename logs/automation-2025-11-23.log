@@ -1,0 +1,58 @@
+11:34:03.269 [main] INFO  testCases.TC001_AccountRegistrationTest ********finished TC001_AccountRegistrationTest  **********
+11:34:05.672 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+11:44:31.811 [main] INFO  org.testng.internal.Utils [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpencartV121\test-output\testng-failed.xml
+
+11:44:34.903 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+11:45:08.914 [main] INFO  org.testng.internal.Utils [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpencartV121\test-output\testng-failed.xml
+
+11:45:11.801 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+11:45:14.088 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+11:45:14.088 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+12:00:32.416 [main] INFO  org.testng.internal.Utils [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpencartV121\master.xml
+
+12:00:38.439 [main] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+12:00:38.745 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...
+12:00:39.130 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on register
+12:00:39.160 [main] INFO  testCases.TC001_AccountRegistrationTest providing customer details..........
+12:00:41.540 [main] INFO  testCases.TC001_AccountRegistrationTest ********finished TC001_AccountRegistrationTest  **********
+12:00:44.529 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+12:00:50.786 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+12:00:50.787 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+12:00:58.161 [main] INFO  testCases.TC003_LoginDDT  ********* Starting TC003_LoginDDT  ********** 
+12:01:10.758 [main] INFO  testCases.TC003_LoginDDT  ********* Starting TC003_LoginDDT  ********** 
+12:01:21.675 [main] INFO  testCases.TC003_LoginDDT  ********* finished TC003_LoginDDT  ********** 
+12:01:21.679 [main] INFO  testCases.TC003_LoginDDT  ********* Starting TC003_LoginDDT  ********** 
+12:01:33.378 [main] INFO  testCases.TC003_LoginDDT  ********* finished TC003_LoginDDT  ********** 
+12:01:33.382 [main] INFO  testCases.TC003_LoginDDT  ********* Starting TC003_LoginDDT  ********** 
+12:01:43.922 [main] INFO  org.testng.internal.Utils [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpencartV121\master.xml
+
+12:01:46.643 [main] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+12:01:47.041 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...
+12:01:47.431 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on register
+12:01:47.436 [main] INFO  testCases.TC001_AccountRegistrationTest providing customer details..........
+12:01:49.500 [main] INFO  testCases.TC001_AccountRegistrationTest ********finished TC001_AccountRegistrationTest  **********
+12:01:55.555 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+12:02:00.387 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+12:02:00.389 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+12:03:22.953 [main] INFO  org.testng.internal.Utils [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpencartV121\master.xml
+
+12:03:27.503 [main] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+12:03:28.452 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...
+12:03:29.000 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on register
+12:03:29.006 [main] INFO  testCases.TC001_AccountRegistrationTest providing customer details..........
+12:03:31.907 [main] INFO  testCases.TC001_AccountRegistrationTest ********finished TC001_AccountRegistrationTest  **********
+12:03:34.659 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+12:03:36.984 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+12:03:36.985 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+12:08:53.170 [main] INFO  org.testng.internal.Utils [TestNG] Running:
+  C:\Users\dell\eclipse-workspace\OpencartV121\CrossBrowserTesting.xml
+
+12:08:56.289 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+12:08:57.307 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+12:08:57.439 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...
+12:08:57.562 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...

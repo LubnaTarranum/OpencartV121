@@ -1,0 +1,26 @@
+12:09:07.678 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest Test Failed
+12:09:17.798 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest Test Failed
+09:57:40.969 [main] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+09:57:42.087 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...
+09:57:42.582 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on register
+09:57:42.629 [main] INFO  testCases.TC001_AccountRegistrationTest providing customer details..........
+09:57:45.948 [main] INFO  testCases.TC001_AccountRegistrationTest ********finished TC001_AccountRegistrationTest  **********
+09:57:48.957 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+09:57:52.573 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+09:57:52.574 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+10:24:17.057 [main] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+10:24:17.303 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...
+10:24:17.655 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on register
+10:24:17.661 [main] INFO  testCases.TC001_AccountRegistrationTest providing customer details..........
+10:24:19.938 [main] INFO  testCases.TC001_AccountRegistrationTest ********finished TC001_AccountRegistrationTest  **********
+10:24:22.134 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+10:24:24.451 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+10:24:24.451 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+10:45:59.969 [main] INFO  testCases.TC001_AccountRegistrationTest ********  TC001_AccountRegistrationTest  **********
+10:46:00.241 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on my account link...
+10:46:00.631 [main] INFO  testCases.TC001_AccountRegistrationTest clicked on register
+10:46:00.635 [main] INFO  testCases.TC001_AccountRegistrationTest providing customer details..........
+10:46:03.164 [main] INFO  testCases.TC001_AccountRegistrationTest ********finished TC001_AccountRegistrationTest  **********
+10:46:05.528 [main] INFO  testCases.TC002_LoginTest *********** Starting TC002_LoginTest ********
+10:46:07.839 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
+10:46:07.840 [main] INFO  testCases.TC002_LoginTest *********** finished TC002_LoginTest ********
